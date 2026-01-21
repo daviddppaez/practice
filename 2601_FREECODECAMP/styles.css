@@ -1,0 +1,102 @@
+/*
+
+Hoja de estilos
+
+* Se puede colocar en el HTML directamente en la etiqueta o con el tag <style>; para mejores prácticas, se usa archivo independiente
+
+*/
+
+/* Importación de Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: 'Montserrat',Verdana, sans-serif;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: lightblue;
+    text-align: center;
+}
+
+h1 {
+    font-family: fantasy;
+    color:blue;
+    font-size: 40px;
+}
+
+img {
+    width: 200px;
+    margin: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.info-div {
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid black;
+    background: white;
+    text-align: left;
+}
+
+.info-div p {
+    margin: 10px 0 0;
+}
+
+#form-div {
+    border-style: solid dotted;
+    border-width: 2px;
+    background: lightgoldenrodyellow;
+    font-size: 12px;
+}
+
+ul,
+ol {
+    padding: 10px 20px;
+}
+
+footer {
+    padding: 40px;
+}
+
+/* Selectores (Atributos) */
+input[type="text"] {
+    margin: 5px 2px;
+    width: 200px;
+    padding: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"],
+button {
+    margin: 5px;
+    padding: 5px;
+}
+
+a[href="https://developer.mozilla.org/es/"] {
+    color: orange;
+}
+
+/* Absolutos y relativos */
+.text-example-one { font-size: 30px;}
+.text-example-two { font-size: 10vw;}
+.text-example-three { font-size: 2em;}
+
+/*
+
+Notas:
+* Dirección: top, bottom, left, right
+* Borde: width, color, style
+
+* Existe prioridad: selector < clase < id < en línea < !importante
+* Colores: Hexadecimal, RGB, RGBA
+
+* Variables: se inicia con (--variable). Para reutilizarse
+* Compatibilidad: Siempre verificar compatibilidad con navegadores
+* Herencia de variable: Solo se usará si es descendiente del elemento padre, si queremos ambito global, se llama al selector ":root"
+
+
+*/

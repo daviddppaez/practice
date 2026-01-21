@@ -1,0 +1,84 @@
+<!-- Declaración (Tipo) -->
+<!DOCTYPE html>
+
+<!-- Etiquetas -->
+<html lang="es"> <!-- Raíz-->
+  <head> <!-- Metadatos-->
+    <title>Práctica</title>
+
+    <!-- Vinculación con CSS -->
+     <link rel="stylesheet" href="styles.css">
+  </head>
+  <body> <!-- Estructura -->
+    <h1>Título H1. Hola</h1>
+    <main>
+      <a href="#imagen-propia">Clic aquí para ver una imagen propia</a>
+
+      <div class="info-div">
+      <h2>Título H2. Mundo</h2>
+
+      <p>Esto es un párrafo. Será usado para notas. Estar al tanto de la documentación en <a href="https://developer.mozilla.org/es/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>. Recordar que los títulos pueden ir hasta H6. Recordar identar código.</p>
+      <p>Estos párrafos están dentro de MAIN, tiene que ser el bloque importante del documento y no debe nacer desde otro elemento de bloque.</p>
+
+      <p>El enlace del primer párrafo tiene noopener (evitar modificación a página de origen) y noreferrer (el destino no sabrá de donde llegó la visita, irá directo). </p>
+      </div>
+
+      <div class="info-div">
+      <h3 id="imagen-propia">Miren esta imagen, es propia</h3>
+
+      <a href="#" target="_blank" rel="noopener noreferrer"><img src="mickey.webp" alt="Imagen Propia"></a>
+
+      <hr>
+      <p>¿Por qué ahora es mía?</p>
+
+      <ul>
+        <li>Era de <s>Disney</s></li>
+        <li>Pasó a <em>Dominio Público</em></li>
+        <li>Ahora lo puedo <strong>utilizar</strong></li>
+      </ul>
+
+      <hr>
+      <p>¿Qué implica eso?</p>
+
+      <ol>
+        <li>Más accesibilidad</li>
+        <li>Más dinero</li>
+        <li>Un mundo mejor</li>
+      </ol>
+      </div>
+
+      <div class="info-div" id="form-div">
+      <h3>Realiza una donación</h3>
+
+      <form action="/">
+        <label for="credito"><input id="credito" type="radio" name="tipo-tarjeta" value="cr">Crédito</label>
+
+        <label for="debito"><input id="debito" type="radio" name="tipo-tarjeta" value="db">Débito</label>
+        <br>
+
+        <input type="text" placeholder="Coloca tu número de tarjeta" required>
+        <br>
+
+        <input type="text" placeholder="Coloca el valor solidario" required>
+        <br>
+
+        <label for="pago-mensual">        <input type="checkbox" name="pago-mensual" value="pm" id="pago-mensual" checked> Quiero pagar mensualmente</label>
+        <br>
+
+        <button type="submit">Pagar</button>
+      </form>
+      </div>
+
+      <div class="info-div">
+        <p class="text-example-one">Fijo a 30px</p>
+        <p class="text-example-two">Relativo a 10vw</p>
+        <p class="text-example-three">Relativo a 2em</p>
+      </div>
+
+    </main>
+
+    <footer> <!-- Pie de página -->
+        <p><small>Derechos Libres</small></p>
+    </footer>
+  </body>
+</html>

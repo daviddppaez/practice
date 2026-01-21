@@ -1,0 +1,73 @@
+body {
+    background-color: gray;
+    font-family: sans-serif;
+} 
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    background-color: white;
+    list-style: none;
+    margin: 10px 0;
+    padding: 0;
+    height: 10rem;
+}
+
+li {
+    background-color: chocolate;
+    color: white;
+    border: 1px dashed black;
+    padding: 5px;
+}
+
+.myCodeFlex1 {
+    display: flex;
+    flex-direction: row; /* Dirección por defecto */
+    justify-content: flex-start; /* Distribución horizontal*/
+    align-items: stretch; /* Distribución vertical*/
+    column-gap: 10px;
+}
+
+.myCodeFlex1 li {
+    flex-grow: 1;
+}
+
+.myCodeFlex2 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.myCodeFlex2 li:nth-child(2) {
+    align-self: flex-end;
+}
+
+.myCodeFlex3 {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap; /* Desencadena para abajo por espacio */
+    row-gap: 10px;
+}
+
+.myCodeFlex4 {
+    display: flex;
+    justify-content: flex-start;
+    flex-flow: row wrap; /* Fusión de direction y wrap */
+    gap: 10px;
+}
+
+.myCodeFlex5 { /* Div Centrado */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*
+Notas
+
+"order": con valores positivos y negativos podemos cambiar el orden de los hijos flex, debe usarse con precaución, porque los lectores y accesibilidad gestionarán según el orden del HTML. Si varios hijos tienen misma clase/referente, se agrupan para pertenecer a la posición seleccionada
+
+*/
