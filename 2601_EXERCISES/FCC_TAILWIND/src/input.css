@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+    .card-flex {
+        @apply bg-gray-100 dark:bg-gray-700 text-black dark:text-white w-[100px] rounded-md p-2;
+    }
+    .imgcard-flex {
+        @apply w-full h-[50px] bg-gray-400 dark:bg-gray-600 rounded-md;
+    }
+    .card-grid {
+         @apply bg-red-100 dark:bg-red-800 text-black dark:text-white w-full rounded-md px-6 py-3 ;
+    }
+}
