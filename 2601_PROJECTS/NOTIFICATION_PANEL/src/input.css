@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer components {
+    .main {
+        @apply max-w-[480px] m-auto;
+    }
+
+    .myNoti {
+        @apply bg-blue-400 dark:bg-gray-800 text-white px-2 py-0.5 rounded-md;
+    }
+    .myNotiInfo {
+        @apply bg-blue-100 mx-4 mb-3 p-4 rounded-md flex gap-x-4 cursor-pointer;
+    }
+    .myNotiInfoChecked {
+        @apply bg-gray-100 mx-4 mb-3 p-4 rounded-md flex gap-x-4;
+    }
+    .myProfilePhoto {
+        @apply w-10 h-10 rounded-full bg-gray-600 ;
+    }
+    .myNotiName {
+        @apply font-semibold;
+    }
+    .myNotiReference {
+        @apply text-gray-800;
+    }
+    .myNotiView {
+        @apply text-red-800;
+    }
+    .myNotiDate {
+        @apply text-gray-800 font-light text-sm mt-2;
+    }
+
+    .myPreviewMessage {
+        @apply border-1 border-gray-300 rounded-md p-2 mt-2 text-gray-600 text-sm;
+    }
+
+    .myPreviewPhoto {
+        @apply w-10 h-10 bg-gray-600 rounded-md self-end;
+    }
+
+
+}
