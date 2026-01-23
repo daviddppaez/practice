@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --first-color: #f08080;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f6f6f6;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+h3 {
+    font-size: 1.75em;
+}
+
+p,
+ul {
+    font-size: 1em;
+}
+
+button {
+    font-size: 1.25em;
+    padding: 7px 14px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.2);
+    background: var(--first-color);
+    color: #fff;
+}
+
+button:hover {
+    color: var(--first-color);
+    background-color: #f6f6f6;
+    cursor: pointer;
+}
+
+.my-container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+header {
+    background: var(--first-color);
+    padding: 7px;
+}
+
+header .my-logo {
+    padding: 7px;
+    font-weight: bold;
+    font-size: 1.75em;
+}
+
+header .my-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header nav {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+header a {
+    padding: 7px 14px;
+    text-decoration: none;
+    color: #f6f6f6;
+}
+
+header a:hover {
+    color: var(--first-color);
+    background: #f6f6f6;
+}
+
+#my-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 21px;
+    height: 75vh;
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("media/img-001.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+#my-principal h1 {
+    color: #f6f6f6;
+}
+
+#my-principal button {
+    font-size: 1.5em;
+    padding: 14px 21px;
+}
+
+#my-whoweare .my-container {
+    text-align: center;
+    padding: 25vh 21px;
+}
+
+#my-steps .my-container {
+    background: #303030;
+    color: #f6f6f6;
+    text-align: center;
+    padding: 25vh 21px;
+}
+
+#my-steps p {
+    display: none;
+}
+
+#my-steps .my-cart {
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)), url("media/img-001.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin: 21px 0;
+    padding: 21px;
+    border-radius: 14px;
+}
+
+#my-recommendations .my-container {
+    text-align: center;
+    padding: 25vh 21px;
+
+}
+
+#my-recommendations li {
+    list-style: none;
+}
+
+#my-start {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 21px;
+    height: 75vh;
+    background-color: #303030;
+    color: #f6f6f6;
+}
+
+footer .my-container {
+    background-color: #303030;
+    color: var(--first-color);
+    padding: 21px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 720px) {
+
+    header {
+        position: fixed;
+        width: 100%;
+    }
+    
+    header .my-container {
+        flex-direction: row;
+    }
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+#my-whoweare .my-container {
+    text-align: left;
+    max-width: 720px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+}
+
+#my-whoweare .my-imgcontainer {
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("media/img-001.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 500px;
+    height: 250px;
+    border-radius: 14px;
+}
+
+#my-steps .my-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#my-steps h2 {
+    width: 100%;
+}
+
+#my-steps p {
+    display: block;
+    padding: 21px 0;
+}
+
+#my-steps .my-cart {
+    margin: 21px;
+    border-radius: 14px;
+    flex: 1;
+    box-shadow: 0 0 20px black;
+}
+
+#my-recommendations .my-container {
+    text-align: right;
+    padding: 25vh 21px;
+    display: flex;
+justify-content: center;
+align-items: center;
+gap: 21px;
+}
+
+#my-recommendations .my-imgcontainer {
+    background-image: url("media/img-001.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    width: 250px;
+    height: 250px;
+    border-radius: 14px;
+
+}
+
+#my-recommendations li {
+    list-style: none;
+}
+
+}
