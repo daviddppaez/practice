@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Inter';
+  src: url(./fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-lime-green: hsl(163, 72%, 41%);
+  --color-bright-red: hsl(156, 69%, 56%);
+  --color-blue-toggle: hsl(210, 78%, 56%);
+  --font-display: 'Inter', sans-serif;
+}

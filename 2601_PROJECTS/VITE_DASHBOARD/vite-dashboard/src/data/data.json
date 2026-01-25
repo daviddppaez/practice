@@ -1,0 +1,106 @@
+{
+    "overview": [
+        {
+            "id": "001",
+            "network": "facebook",
+            "user": "@daviddppaez",
+            "audienceType": "followers",
+            "audience": 1987,
+            "today": 12,
+            "isUp": true
+        },
+        {
+            "id": "002",
+            "network": "twitter",
+            "user": "@daviddppaez",
+            "audienceType": "followers",
+            "audience": 1044,
+            "today": 99,
+            "isUp": false
+        },
+        {
+            "id": "003",
+            "network": "instagram",
+            "user": "@daviddppaez",
+            "audienceType": "followers",
+            "audience": 10000,
+            "today": 1099,
+            "isUp": true
+        },
+        {
+            "id": "004",
+            "network": "youtube",
+            "user": "@daviddppaez",
+            "audienceType": "suscribers",
+            "audience": 127456,
+            "today": 456,
+            "isUp": true
+        } 
+    ],
+    "overviewtoday": [
+        {
+            "id": "001",
+            "network": "facebook",
+            "statsType": "Vistas de página",
+            "stats": 87,
+            "porcentaje": 3,
+            "isUp": true
+        },
+                {
+            "id": "002",
+            "network": "facebook",
+            "statsType": "Likes",
+            "stats": 52,
+            "porcentaje": 2,
+            "isUp": false
+        },
+        {
+            "id": "003",
+            "network": "instagram",
+            "statsType": "Likes",
+            "stats": 5462,
+            "porcentaje": 2257,
+            "isUp": true
+        },
+        {
+            "id": "004",
+            "network": "instagram",
+            "statsType": "Vista de perfil",
+            "stats": 52123,
+            "porcentaje": 1357,
+            "isUp": true
+        },
+        {
+            "id": "005",
+            "network": "twitter",
+            "statsType": "Retweets",
+            "stats": 117,
+            "porcentaje": 43,
+            "isUp": true
+        },
+        {
+            "id": "006",
+            "network": "twitter",
+            "statsType": "Likes",
+            "stats": 507,
+            "porcentaje":453,
+            "isUp": true
+        },
+        {
+            "id": "007",
+            "network": "youtube",
+            "statsType": "Likes",
+            "stats": 107,
+            "porcentaje": 46,
+            "isUp": false
+        },
+        {
+            "id": "008",
+            "network": "youtube",
+            "statsType": "Vistas totales",
+            "stats": 1407,
+            "porcentaje": 278,
+            "isUp": false
+        }
+    ]
+}
