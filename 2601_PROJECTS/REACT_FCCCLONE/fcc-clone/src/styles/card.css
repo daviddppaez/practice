@@ -1,0 +1,42 @@
+.myDiv {
+    width: 100%;
+    min-height: 100px;
+    background: #f6f6f6;
+    margin: 4px 0;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    box-shadow: 0 0 4px gray;
+    display: flex;
+}
+
+.myDiv:hover {
+    box-shadow: 0 0 12px gray;
+}
+
+.myImgDiv {
+    width: 100px;
+    height: 100px;
+    background: gray;
+    border-radius: 12px;
+    border: 1px solid gray;
+}
+
+.myText {
+    padding: 0 16px;
+}
+
+.myName {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.myJob {
+    font-style: italic;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+.myTestimony {
+    color: #202020;
+}
